@@ -1,5 +1,8 @@
 # Lab 04 · Infrastructure as Code with Terraform on Azure
 
+### Watch me build this lab!
+🎬 [Watch the video walkthrough on Loom](https://www.loom.com/share/443e09e8edac44338f957536d2069ed8)
+
 **Portfolio write-up by Pablo Molina Chemali** 
 
 In this lab, I focused on a common cloud engineering task: adding one resource to an existing network and reviewing exactly what will change. The first deployment defines an Azure resource group, virtual network, and subnet. The second adds a network security group (NSG). Comparing the two Terraform plans shows how to spot an unexpected deletion or replacement before approving a change.
